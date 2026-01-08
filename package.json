@@ -1,0 +1,17 @@
+{
+    "name": "truth-table",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "build": "tsc",
+        "dev": "concurrently --names \"tsc,node\" -c \"auto\" --pad-prefix  \"tsc -w\" \"node --watch ./bin/tt.js\""
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "devDependencies": {
+        "@types/node": "^24.3.1"
+    }
+}
